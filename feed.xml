@@ -3,19 +3,44 @@
 	<title>Rijkspodcastregister</title>
 	<subtitle>Dit zijn de nieuwste afleveringen van podcasts geproduceerd door, in opdracht van, of in samenwerking met de Rijksoverheid.</subtitle>
 	<link href="https://rijkspodcast.koenvh.nl" />
-	<updated>2026-12-06T15:21:11Z</updated>
+	<updated>2026-12-07T18:39:51Z</updated>
 	<author>
 		<name>Koen van Hove</name>
 	</author>
 	<id>urn:uuid:c63bba2d-b196-4dc4-ae5d-312e0894f8f0</id>
+	<entry>
+		<title>Enter - AI versnelt de dreiging</title>
+		<link href="https://podcasts.apple.com/nl/podcast/ai-versnelt-de-dreiging/id1648115350?i=1000806133445&amp;uo=4" rel="alternate" />
+		<summary>ArtificiaI Intelligence (AI) gaat digitale aanvallen sneller, makkelijker en op grotere schaal mogelijk maken. De komende jaren zullen we meer kwetsbaarheden ontdekken en zullen aanvallers die waarschijnlijk ook sneller kunnen misbruiken. Daarvoor hebben zij niet per se de nieuwste frontiermodellen nodig, ook laagdrempeligere AI-modellen kunnen daarbij helpen. Dat klinkt misschien zorgwekkend, maar deze ontwikkeling is niet nieuw. AI versnelt vooral een trend die al langer zichtbaar is. Het legt de vinger op ‘de kwetsbare plek.’
+ 
+In deze aflevering van Enter spreken we met Bram van Aggelen(adviseur cybersecurity) en Juriaan Spierenburg (senior dreigingsanalist) van het NCSC. Ze leggen uit welke veranderingen zij verwachten door de adoptie van AI in cyberaanvallen en welke aanpassingen binnen jouw organisatie kunnen helpen om de risico’s zichtbaar te maken en te verkleinen.
+Presentatie: Bert BentsinkGasten: Bram van Aggelen (adviseur cybersecurity, NCSC) en Juriaan Spierenburg (senior dreigingsanalist, NCSC) Redactie: NCSC &amp; DPIMontage en geluid: Practical Media
+
+Geïnteresseerd in meer?
+AI legt de vinger op de kwetsbare plek (blog van Bram vanAggelen en Juriaan Spierenburg): AI legt de vinger op de kwetsbare plek | NCSC
+
+De 5 basisprincipes: Basisprincipes | NCSC
+
+Statement: ‘AI versnelt de dreiging: nu handelen isnoodzakelijk.’ Statement: 'AI versnelt de dreiging: nu handelen is noodzakelijk' | NCSC
+Artificial Intelligence in de Cyber Kill ChAIn: Artificial Intelligence in de Cyber Kill ChAIn | NCSC
+
+Webinar: Webinar terugkijken: Recente aanvallen met AI - Lessons learned en wat te doen | NCSC
+
+Cybersecuritybeeld 2026: Cybersecuritybeeld 2026: AI versnelt en vergroot de dreiging | NCSC</summary>
+		<author>
+			<name>NCSC</name>
+		</author>
+		<link href="https://anchor.fm/s/bd8e1eb8/podcast/play/130733929/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2F438485454-44100-2-7c9d693a554ba8.mp3" type="audio/mpeg" rel="enclosure" />
+		<id>https://rijkspodcast.koenvh.nl/appleid/1000806133445</id>
+		<updated>2026-12-07T08:00:00Z</updated>
+	</entry>
 	<entry>
 		<title>Zorgklank - handvatten voor professionals in de zorg - S2E29: Een halfuur terug op je werkdag. Wat zou jij ermee doen?</title>
 		<link href="https://podcasts.apple.com/nl/podcast/s2e29-een-halfuur-terug-op-je-werkdag-wat-zou-jij-ermee-doen/id1780286589?i=1000805338363&amp;uo=4" rel="alternate" />
 		<summary>Bij Careyn kan het inspreken van een rapportage een medewerker een halfuur per dag schelen. En voor een collega die precies kan vertellen hoe het met een cliënt gaat, maar lang zoekt naar de juiste woorden op papier, levert het nog iets anders op. Het vertrouwen om zélf een goede rapportage te maken.
  Klinkt eenvoudig. Microfoon aan en gaan. Tot het druk is en je vingers alweer op het toetsenbord liggen. Hoe zorg je dat inspreken ook dán vanzelfsprekend wordt? En hoe helpen de doorbraakmiddelen vanuit het AZWA om wat het ene team al heeft uitgevogeld, ook voor andere teams en regio’s mogelijk te maken?
   
- Daarover praten we in deze aflevering met Chantal Beks, bestuurder van zorgaanbieder Careyn en bestuurslid Actiz en  Barbara de Doelder bestuurder bij Ineen, bestuurder Hadox en praktiserend huisarts en Marijke Zomer waarnemend MT lid bij het ministerie van VWS. Over wat er in de wijk en in de huisartsenpraktijk al lukt, en over de momenten waarop je samen moet puzzelen.
-  
+ Daarover praten we in deze aflevering met Chantal Beks, bestuurder van zorgaanbieder Careyn en bestuurslid Actiz en Barbara de Doelder, bestuurslid bij InEen, bestuurder bij de regionale huisartsenorganisatie Hadoks en praktiserend huisarts. en Marijke Zomer waarnemend MT lid bij het ministerie van VWS. Over wat er in de wijk en in de huisartsenpraktijk al lukt, en over de momenten waarop je samen moet puzzelen.
  En wie bij het woord ‘doorbraakmiddelen’ een wat droog gesprek verwacht, heeft deze drie nog niet samen aan tafel gehoord. Veel luisterplezier!</summary>
 		<author>
 			<name>Ministerie van VWS</name>
