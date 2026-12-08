@@ -3,11 +3,40 @@
 	<title>Rijkspodcastregister</title>
 	<subtitle>Dit zijn de nieuwste afleveringen van podcasts geproduceerd door, in opdracht van, of in samenwerking met de Rijksoverheid.</subtitle>
 	<link href="https://rijkspodcast.koenvh.nl" />
-	<updated>2026-12-07T18:39:51Z</updated>
+	<updated>2026-12-08T07:27:01Z</updated>
 	<author>
 		<name>Koen van Hove</name>
 	</author>
 	<id>urn:uuid:c63bba2d-b196-4dc4-ae5d-312e0894f8f0</id>
+	<entry>
+		<title>Roet in het eten - Verborgen Vongole</title>
+		<link href="https://podcasts.apple.com/nl/podcast/verborgen-vongole/id1641087539?i=1000806317311&amp;uo=4" rel="alternate" />
+		<summary>Het is midden in de nacht. Het Veerse Meer in Zeeland is gehuld in volledige duisternis. Je hoort niks, maar toch gebeurt er wat: in de bosjes aan de kade liggen toezichthouders van de visserij-inspectie verscholen. Ze zijn muisstil. Communiceren gaat door middel van een knopje. Het doel van deze missie? Een groep stropers op heterdaad betrappen. Er vindt namelijk illegale handel plaats: de stropers vissen tapijtschelpen uit het meer, om daarna te verkopen voor consumptie. Maar het natuurgebied is beschermd, de stropers hebben geen vergunning en de schelpen zijn niet getest. En dat brengt grote risico's met zich mee. Hoe kan de NVWA-IOD deze handel zo snel mogelijk stoppen?
+Duik samen met Ben Prins, onderzoeksleiders Marion en Gert en rechercheur Barry in het onderzoek naar de Verborgen Vongole.
+Wil je meer informatie over het werk van de NVWA-IOD? Of ben je zelf geïnteresseerd in een functie als rechercheur? Ga dan naar NVWA.nl/IOD. Hier vind je alles wat je moet weten, inclusief de nieuwste vacatures. Ook kan je op de website melding doen van fraude.
+Heb je vragen? Over de NVWA-IOD, of over de zaak rondom de tapijtschelpen? Mail dan naar podcastiod@nvwa.nl. </summary>
+		<author>
+			<name>NVWA-IOD</name>
+		</author>
+		<link href="https://media.transistor.fm/ada3a6c5/a145a995.mp3" type="audio/mpeg" rel="enclosure" />
+		<id>https://rijkspodcast.koenvh.nl/appleid/1000806317311</id>
+		<updated>2026-12-08T06:00:00Z</updated>
+	</entry>
+	<entry>
+		<title>Traag &amp; Van Mulligen | De podcast van het CBS - Moeten we door vergrijzing straks doorwerken tot ons 72ste?</title>
+		<link href="https://podcasts.apple.com/nl/podcast/moeten-we-door-vergrijzing-straks-doorwerken-tot-ons-72ste/id6812207088?i=1000806316612&amp;uo=4" rel="alternate" />
+		<summary>S1E7: Moeten we door vergrijzing straks doorwerken tot ons 72ste?
+In deze aflevering: spreken we over de gevolgen van vergrijzing voor de arbeidsmarkt. Ouderen doen meer beroep op de zorg en geven geld uit. Zo zorgen ze voor meer banen maar ook meer krapte op de arbeidsmarkt. Tegelijk worden we ook gezonder oud en blijven steeds meer mensen doorwerken na hun pensioen. Met inzichten van Ton Wilthagen, hoogleraar arbeidsmarkt aan Tilburg University.
+Genoemde cijfers &amp; bronnen:
+https://www.cbs.nl/nl-nl/nieuws/2026/43/1-7-procent-werknemers-is-ouder-dan-aow-leeftijd
+https://www.cbs.nl/nl-nl/nieuws/2026/38/aantal-werkenden-tot-aow-leeftijd-tweede-jaar-op-rij-niet-meer-toegenomen</summary>
+		<author>
+			<name>Centraal Bureau voor de Statistiek (CBS)</name>
+		</author>
+		<link href="https://content.rss.com/episodes/402267/3391904/traag-van-mulligen/2026_12_07_13_32_38_a2bc00c5-fe80-4129-bd7a-db609a9cb05c.mp3" type="audio/mpeg" rel="enclosure" />
+		<id>https://rijkspodcast.koenvh.nl/appleid/1000806316612</id>
+		<updated>2026-12-08T06:00:00Z</updated>
+	</entry>
 	<entry>
 		<title>Enter - AI versnelt de dreiging</title>
 		<link href="https://podcasts.apple.com/nl/podcast/ai-versnelt-de-dreiging/id1648115350?i=1000806133445&amp;uo=4" rel="alternate" />
