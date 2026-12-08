@@ -3,11 +3,24 @@
 	<title>Rijkspodcastregister</title>
 	<subtitle>Dit zijn de nieuwste afleveringen van podcasts geproduceerd door, in opdracht van, of in samenwerking met de Rijksoverheid.</subtitle>
 	<link href="https://rijkspodcast.koenvh.nl" />
-	<updated>2026-12-08T07:27:01Z</updated>
+	<updated>2026-12-08T21:48:38Z</updated>
 	<author>
 		<name>Koen van Hove</name>
 	</author>
 	<id>urn:uuid:c63bba2d-b196-4dc4-ae5d-312e0894f8f0</id>
+	<entry>
+		<title>AMLC podcast - 119. Whitelabel ATM - Wie vult die automaat?</title>
+		<link href="https://podcasts.apple.com/nl/podcast/119-whitelabel-atm-wie-vult-die-automaat/id1565172628?i=1000806330898&amp;uo=4" rel="alternate" />
+		<summary>Wat gebeurt er als een geldautomaat niet van een bank is, maar van een commerciële exploitant? In deze aflevering duiken we in de wereld van white-label geldautomaten. Een veiligheidsadviseur van de gemeente Tilburg vertelt hoe een praktijkwaarneming uitgroeide tot een landelijk onderzoek, en onderzoeker Mandy de Koning legt uit wat er naar voren kwam in haar studie naar dit fenomeen.
+Uitgangspunt is een ongemakkelijke vaststelling: criminelen kunnen via deze automaten vermoedelijk op grote schaal cash in het financiële systeem brengen, maar geen enkele partij ziet de hele geldstroom. De vraag die dan resteert, wordt in deze aflevering open gelaten. Wie controleert de exploitant die in het midden van die stroom staat?
+Dit is deel 1 van de tweeluik over whitelabel ATM's. Over twee weken kun je luisteren naar de rol van de banken en de benadering van de wetgever.</summary>
+		<author>
+			<name>AMLC/FIOD</name>
+		</author>
+		<link href="https://anchor.fm/s/56d70950/podcast/play/130007933/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-24%2Ffdd9bb4c-ad73-32dc-a8cf-dfb357fa8706.mp3" type="audio/mpeg" rel="enclosure" />
+		<id>https://rijkspodcast.koenvh.nl/appleid/1000806330898</id>
+		<updated>2026-12-08T07:14:00Z</updated>
+	</entry>
 	<entry>
 		<title>Roet in het eten - Verborgen Vongole</title>
 		<link href="https://podcasts.apple.com/nl/podcast/verborgen-vongole/id1641087539?i=1000806317311&amp;uo=4" rel="alternate" />
@@ -38,22 +51,47 @@ https://www.cbs.nl/nl-nl/nieuws/2026/38/aantal-werkenden-tot-aow-leeftijd-tweede
 		<updated>2026-12-08T06:00:00Z</updated>
 	</entry>
 	<entry>
+		<title>De Publieke Ruimte - Beter meten met het Meethuis en Signaalmanagement</title>
+		<link href="https://podcasts.apple.com/nl/podcast/beter-meten-met-het-meethuis-en-signaalmanagement/id1568120402?i=1000806278306&amp;uo=4" rel="alternate" />
+		<summary>Bijna 80% van de burgers en ondernemers verwacht van de overheid een hogere kwaliteit van dienstverlening dan van bedrijven. Maar hoe weet je als overheidsorganisatie of je aan die verwachting voldoet? En hoe verleg je de focus van sturen op interne doorlooptijden en procesnormen naar klantbeleving en kernwaarden?
+
+Otto Thors en Martijn Grimmius gaan hierover in gesprek met Martijn Lentz (initiatiefnemer van het Overheidsbreed Meethuis voor dienstverlening, werkzaam bij de KVK - binnenkort bij Rijksorganisatie ODI) en Danny Colijn (directeur Dienstverlening bij de gemeente Rotterdam).
+
+Met het Overheidsbreed Meethuis voor dienstverlening en de Rotterdamse aanpak van Signaalmanagement zetten overheden in op continu leren en verbeteren. Vraag is hoe we in de publieke dienstverlening de omslag gaan maken van incidentele enquêtes naar continu signaalmanagement en sturen op de behoeften van een burger die zich écht gehoord, gezien en geholpen voelt.</summary>
+		<author>
+			<name>De Publieke Ruimte</name>
+		</author>
+		<link href="https://mcdn.podbean.com/mf/web/tvdh4qiegrks95nx/Overheidsbreed_Meethuis_DPRa5zqt.mp3" type="audio/mpeg" rel="enclosure" />
+		<id>https://rijkspodcast.koenvh.nl/appleid/1000806278306</id>
+		<updated>2026-12-08T00:13:00Z</updated>
+	</entry>
+	<entry>
 		<title>Enter - AI versnelt de dreiging</title>
 		<link href="https://podcasts.apple.com/nl/podcast/ai-versnelt-de-dreiging/id1648115350?i=1000806133445&amp;uo=4" rel="alternate" />
 		<summary>ArtificiaI Intelligence (AI) gaat digitale aanvallen sneller, makkelijker en op grotere schaal mogelijk maken. De komende jaren zullen we meer kwetsbaarheden ontdekken en zullen aanvallers die waarschijnlijk ook sneller kunnen misbruiken. Daarvoor hebben zij niet per se de nieuwste frontiermodellen nodig, ook laagdrempeligere AI-modellen kunnen daarbij helpen. Dat klinkt misschien zorgwekkend, maar deze ontwikkeling is niet nieuw. AI versnelt vooral een trend die al langer zichtbaar is. Het legt de vinger op ‘de kwetsbare plek.’
  
 In deze aflevering van Enter spreken we met Bram van Aggelen(adviseur cybersecurity) en Juriaan Spierenburg (senior dreigingsanalist) van het NCSC. Ze leggen uit welke veranderingen zij verwachten door de adoptie van AI in cyberaanvallen en welke aanpassingen binnen jouw organisatie kunnen helpen om de risico’s zichtbaar te maken en te verkleinen.
-Presentatie: Bert BentsinkGasten: Bram van Aggelen (adviseur cybersecurity, NCSC) en Juriaan Spierenburg (senior dreigingsanalist, NCSC) Redactie: NCSC &amp; DPIMontage en geluid: Practical Media
+
+Presentatie: Bert Bentsink
+Gasten: Bram van Aggelen (adviseur cybersecurity, NCSC) en Juriaan Spierenburg (senior dreigingsanalist, NCSC) 
+Redactie: NCSC &amp; DPI
+Montage en geluid: Practical Media
+
 
 Geïnteresseerd in meer?
 AI legt de vinger op de kwetsbare plek (blog van Bram vanAggelen en Juriaan Spierenburg): AI legt de vinger op de kwetsbare plek | NCSC
 
+
 De 5 basisprincipes: Basisprincipes | NCSC
 
+
 Statement: ‘AI versnelt de dreiging: nu handelen isnoodzakelijk.’ Statement: 'AI versnelt de dreiging: nu handelen is noodzakelijk' | NCSC
+
 Artificial Intelligence in de Cyber Kill ChAIn: Artificial Intelligence in de Cyber Kill ChAIn | NCSC
 
+
 Webinar: Webinar terugkijken: Recente aanvallen met AI - Lessons learned en wat te doen | NCSC
+
 
 Cybersecuritybeeld 2026: Cybersecuritybeeld 2026: AI versnelt en vergroot de dreiging | NCSC</summary>
 		<author>
