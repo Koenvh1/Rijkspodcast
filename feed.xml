@@ -3,11 +3,54 @@
 	<title>Rijkspodcastregister</title>
 	<subtitle>Dit zijn de nieuwste afleveringen van podcasts geproduceerd door, in opdracht van, of in samenwerking met de Rijksoverheid.</subtitle>
 	<link href="https://rijkspodcast.koenvh.nl" />
-	<updated>2026-12-08T21:48:38Z</updated>
+	<updated>2026-12-10T00:39:14Z</updated>
 	<author>
 		<name>Koen van Hove</name>
 	</author>
 	<id>urn:uuid:c63bba2d-b196-4dc4-ae5d-312e0894f8f0</id>
+	<entry>
+		<title>Delta en Duiten - Sabine Biesheuvel en Ellen van Bueren</title>
+		<link href="https://podcasts.apple.com/nl/podcast/sabine-biesheuvel-en-ellen-van-bueren/id1810408656?i=1000806664401&amp;uo=4" rel="alternate" />
+		<summary>Klimaatverandering stelt steden voor grote uitdagingen. In Rotterdam staan buitendijkse gebieden onder druk door stijgende waterstanden, terwijl ook bodemdaling en funderingsproblemen steeds nadrukkelijker spelen. In de film ‘The price of staying’ van Resilient Delta gaat het over de vraag hoe de buitendijkse wijk Noordereiland beschermd kan worden. 
+In deze aflevering van Delta &amp; Duiten praat presentator Maarten Bouwhuis over het thema van die film met Sabine Biesheuvel, wethouder Klimaat, Circulair en Buitenruimte van Rotterdam. Zij vertelt hoe Rotterdam samen met bewoners, banken en verzekeraars zoekt naar oplossingen voor kwetsbare wijken zoals Noordereiland. Ellen van Bueren, hoogleraar Management van Stedelijke Ontwikkeling aan de TU Delft, schetst hoe de financiële sector een rol kan spelen bij klimaatadaptatie en waarom niet alleen naar individuele woningen, maar ook naar hele wijken moet worden gekeken. De vraag is uiteindelijk: wat ís de prijs om te blijven?
+Delta &amp; Duiten is een podcast van de publieke-private samenwerking NL AAA Klimaatbestendig en wordt mogelijk gemaakt door het Ministerie van Infrastructuur en Waterstaat. Maarten Bouwhuis gaat in gesprek met beleidsmakers, wetenschappers en financiële experts, over klimaatadaptatie en over de fysieke en de financiële gevolgen hiervan.</summary>
+		<author>
+			<name>Bureau Scherpte Diepte</name>
+		</author>
+		<link href="https://media.transistor.fm/f857b8e8/4c93835d.mp3" type="audio/mpeg" rel="enclosure" />
+		<id>https://rijkspodcast.koenvh.nl/appleid/1000806664401</id>
+		<updated>2026-12-10T00:00:00Z</updated>
+	</entry>
+	<entry>
+		<title>Dossier WODC - Dossier WODC Live: Femicide</title>
+		<link href="https://podcasts.apple.com/nl/podcast/dossier-wodc-live-femicide/id1724937331?i=1000806659435&amp;uo=4" rel="alternate" />
+		<summary>De elfde editie van Dossier WODC Live heeft plaatsgevonden aan Maastricht University en ging over femicide. In deze aflevering spreekt host Sophie van 't Klooster met Laurie Ritzen (MU) over het onderzoek dat zij en haar team hebben gedaan naar de erkenning en herkenning van femicide in de Nederlandse rechtspraktijk.
+Wil jij op de volgende kringverjaardag met deze en andere weetjes kunnen komen over dit onderwerp? Luister dan snel naar deze elfde editie van Dossier WODC Live!
+Meer weten over dit onderzoek? Lees ⁠hier⁠ het volledige rapport.
+Voor meer onderzoek naar dit en andere onderwerpen binnen de rechtsstaat, ga naar ⁠⁠www.wodc.nl⁠
+Opnames op locatie verzorgd door NFGD.</summary>
+		<author>
+			<name>WODC</name>
+		</author>
+		<link href="https://anchor.fm/s/e9f55368/podcast/play/130998164/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F916fd6cf-c42b-5833-1fbc-64467ecd801a.mp3" type="audio/mpeg" rel="enclosure" />
+		<id>https://rijkspodcast.koenvh.nl/appleid/1000806659435</id>
+		<updated>2026-12-09T23:05:00Z</updated>
+	</entry>
+	<entry>
+		<title>Podcast #ONDERMIJNING - #51 Lindsey Beukhof over KSA</title>
+		<link href="https://podcasts.apple.com/nl/podcast/51-lindsey-beukhof-over-ksa/id1658801107?i=1000806549369&amp;uo=4" rel="alternate" />
+		<summary>Illegaal gokken is meer dan alleen een kansspel buiten de regels. Achter de inzet en de grote bedragen kunnen criminele netwerken zitten die illegaal gokken inzetten om crimineel verkregen geld wit te wassen en hun invloed verder uit te breiden. 
+Zo raakt de wereld van illegaal gokken verweven met ondermijnende criminaliteit. Daarmee vormt illegaal gokken een risico voor de samenleving en de aanpak van ondermijning.
+In deze aflevering vertelt Lindesy Beukhof, Inspecteur illegaal fysiek kansspelaanbod, over de Kansspelautoriteit in relatie tot Ondermijning. 
+Wat is de Kansspelautoriteit? Welke controles voert de Kansspelautoriteit uit? Wanneer wordt illegaal gokken ondermijning? Hoe werkt de Kansspelautoriteit samen met partners?
+Aan tafel zitten twee leden van Team #ONDERMIJNING: Alain Meijer en BOOST-student Ruben. Samen stellen ze Lindsey vragen over de rol van de Kansspelautoriteit, acties en controles, poker in woningen en online gokken.</summary>
+		<author>
+			<name>Politie Nederland</name>
+		</author>
+		<link href="https://anchor.fm/s/d45234f4/podcast/play/131000454/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F438856345-44100-2-bed2e1188dd058.mp3" type="audio/mpeg" rel="enclosure" />
+		<id>https://rijkspodcast.koenvh.nl/appleid/1000806549369</id>
+		<updated>2026-12-09T11:00:00Z</updated>
+	</entry>
 	<entry>
 		<title>AMLC podcast - 119. Whitelabel ATM - Wie vult die automaat?</title>
 		<link href="https://podcasts.apple.com/nl/podcast/119-whitelabel-atm-wie-vult-die-automaat/id1565172628?i=1000806330898&amp;uo=4" rel="alternate" />
