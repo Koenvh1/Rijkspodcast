@@ -3,11 +3,34 @@
 	<title>Rijkspodcastregister</title>
 	<subtitle>Dit zijn de nieuwste afleveringen van podcasts geproduceerd door, in opdracht van, of in samenwerking met de Rijksoverheid.</subtitle>
 	<link href="https://rijkspodcast.koenvh.nl" />
-	<updated>2026-12-15T00:47:37Z</updated>
+	<updated>2026-12-16T01:59:59Z</updated>
 	<author>
 		<name>Koen van Hove</name>
 	</author>
 	<id>urn:uuid:c63bba2d-b196-4dc4-ae5d-312e0894f8f0</id>
+	<entry>
+		<title>Alles op Tafel - In gesprek met hun dochters</title>
+		<link href="https://podcasts.apple.com/nl/podcast/in-gesprek-met-hun-dochters/id1682977468?i=1000807587955&amp;uo=4" rel="alternate" />
+		<summary>In deze allerlaatste* aflevering van Alles op Tafel gaan Mariëtte en Jörgen in gesprek met hun eigen dochters: Hoe gaat het verder met de cultuurverandering als Mariëtte einde van dit jaar (31 december 2026) stopt als Regeringscommissaris (waarmee deze functie ook komt te vervallen)? Er wordt vaak gezegd ‘het is aan de nieuwe generatie’, maar is dat zo? 
+ 
+Hoe kijken hun dochters naar hun eigen generatie en die van hun ouders, die nog meer hebben meegemaakt hoe het is om in ongelijkheid te leven? Welk effect hebben de gesprekken aan de keukentafel thuis gehad op hoe zij nu in hun eigen relatie staan? En wat is de invloed geweest van programma’s als ’16 and pregnant’ en veelgebruikte termen als ‘breezersletjes’ op hoe zij omgaan met seksualiteit, wensen en grenzen?
+ 
+Een gesprek dat net als alle voorgaande podcastgesprekken smaakt naar meer… Dus wie weet komen jullie Jörgen en Mariëtte straks nog tegen aan stamtafels in cafés, om met net zoveel passie en plezier als in deze podcast alles op tafel te blijven leggen.
+
+Insta: ⁠⁠@mariettehamer⁠⁠
+Website: ⁠⁠www.rcgog.nl⁠⁠
+E-mail: ⁠⁠contact@rcgog.nl⁠⁠
+Geproduceerd door: Fly on the Ball
+Cover: Jip van den Toorn
+Muziek: Bram Kniest
+Zang: Hadewych Minis</summary>
+		<author>
+			<name>Mariëtte Hamer met Jörgen Raymann (seizoen 2) en Sahil Amar Aïssa (seizoen 1)</name>
+		</author>
+		<link href="https://anchor.fm/s/df19415c/podcast/play/131143114/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F439057249-44100-2-1c7c59ded87378.mp3" type="audio/mpeg" rel="enclosure" />
+		<id>https://rijkspodcast.koenvh.nl/appleid/1000807587955</id>
+		<updated>2026-12-15T06:00:00Z</updated>
+	</entry>
 	<entry>
 		<title>Leren verbeteren podcasts - #23 Wat is een goede docent?</title>
 		<link href="https://podcasts.apple.com/nl/podcast/23-wat-is-een-goede-docent/id1562352812?i=1000806957077&amp;uo=4" rel="alternate" />
