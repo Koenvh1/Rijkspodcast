@@ -3,11 +3,26 @@
 	<title>Rijkspodcastregister</title>
 	<subtitle>Dit zijn de nieuwste afleveringen van podcasts geproduceerd door, in opdracht van, of in samenwerking met de Rijksoverheid.</subtitle>
 	<link href="https://rijkspodcast.koenvh.nl" />
-	<updated>2026-12-29T14:40:43Z</updated>
+	<updated>2026-12-30T23:24:13Z</updated>
 	<author>
 		<name>Koen van Hove</name>
 	</author>
 	<id>urn:uuid:c63bba2d-b196-4dc4-ae5d-312e0894f8f0</id>
+	<entry>
+		<title>Podcast #ONDERMIJNING - #52 Jessica en Vivienne over Reclassering</title>
+		<link href="https://podcasts.apple.com/nl/podcast/52-jessica-en-vivienne-over-reclassering/id1658801107?i=1000810125428&amp;uo=4" rel="alternate" />
+		<summary>Jongeren en jongvolwassenen die betrokken raken bij criminaliteit kunnen verstrikt raken in criminele netwerken. Loskomen uit die omgeving en een andere toekomst opbouwen vraagt tijd, begeleiding en perspectief. De reclassering ondersteunt hen daarbij. 
+
+Zij werkt aan een veiligere samenleving door daders te begeleiden naar gedragsverandering en zo nieuwe slachtoffers te voorkomen In deze aflevering vertellen reclasseringsmedewerkers Jessica en Vivienne over hun dagelijkse werk. Wat doet de reclassering precies? Hoe begeleiden zij jongeren en jongvolwassenen die betrokken zijn geraakt bij criminaliteit? En welke voorzieningen zijn daarbij beschikbaar? 
+
+Ook bespreken we het programma Preventie met Gezag en de aandacht, het geduld en de lange adem die hun werk vraagt. Aan tafel zitten twee leden van Team #ONDERMIJNING, Alain Meijer en BOOST-student Carlijn Creemers. Samen gaan zij met Jessica en Vivienne in gesprek over de mensen achter de dossiers en het werk dat nodig is om verandering mogelijk te maken.</summary>
+		<author>
+			<name>Politie Nederland</name>
+		</author>
+		<link href="https://anchor.fm/s/d45234f4/podcast/play/132586400/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F441045891-44100-2-dceb0aa057ff2.mp3" type="audio/mpeg" rel="enclosure" />
+		<id>https://rijkspodcast.koenvh.nl/appleid/1000810125428</id>
+		<updated>2026-12-30T14:00:00Z</updated>
+	</entry>
 	<entry>
 		<title>Klapmok met Thee - #131 All you need is thuisfront</title>
 		<link href="https://podcasts.apple.com/nl/podcast/131-all-you-need-is-thuisfront/id1566819266?i=1000809494881&amp;uo=4" rel="alternate" />
